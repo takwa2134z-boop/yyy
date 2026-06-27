@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>مواقيت الصلاة والجوامع</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>🕌 “وَأَقِمِ الصَّلَاةَ لِذِكْرِي”</h1>
+    <p>مواقيت الصلاة + أقرب الجوامع حسب موقعك</p>
+
+    <button onclick="startApp()">📍 تشغيل الموقع</button>
+
+    <div class="prayer-box">
+      <p id="location">📍 جاري تحديد موقعك...</p>
+      <p id="prayer-times">🕋 تحميل مواقيت الصلاة...</p>
+    </div>
+  </header>
+
+  <!-- MAP -->
+  <section>
+    <div id="map"></div>
+  </section>
+
+  <!-- MOSQUES -->
+  <section class="container">
+    <h2>🕌 الجوامع القريبة</h2>
+    <div id="list"></div>
+  </section>
+
+  <!-- ADHKAR -->
+  <section class="adhkar">
+    <h2>📿 أذكار</h2>
+    <p>“سبحان الله، الحمد لله، لا إله إلا الله، الله أكبر”</p>
+    <p>“اللهم أعني على ذكرك وشكرك وحسن عبادتك”</p>
+  </section>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
